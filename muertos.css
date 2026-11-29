@@ -1,3 +1,12 @@
+estilos
+:root{
+    --naranja: #f57c00;
+    --amarillo: #ffd54f;
+    --morado: #5b1a8a;
+    --rosa: #e91e63;
+    --noche: #121212;
+    --papel: #fff5e6;
+
 /* Colores de la fiesta:
    naranja cempasúchil, morado, rosa mexicano, amarillo y noche */
 :root{
@@ -7,11 +16,95 @@
     --rosa: #d81b78;
     --noche: #1f1033;
     --papel: #fff6e5;
+ main
 }
 
 body.muertos{
     background-color: var(--papel);
     color: var(--noche);
+ estilos
+    font-family: sans-serif;
+
+    background-image:
+    radial-gradient(
+        circle at 10px 10px,
+        rgba(245,124,0,.08) 2px,
+        transparent 2px
+    );
+
+    background-size: 40px 40px;
+}
+
+.muertos header{
+    background: linear-gradient(
+        90deg,
+        var(--morado),
+        #7b1fa2
+    );
+}
+
+.muertos .logo{
+    color: var(--amarillo);
+}
+
+.muertos header a:link,
+.muertos header a:visited,
+.muertos header a:active{
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: all .3s ease;
+}
+
+.muertos header a:hover{
+    color: var(--amarillo);
+    background-color: rgba(255, 213, 79, .15);
+}
+
+.muertos button{
+    color: white;
+    background-color: var(--naranja);
+    border: 3px solid var(--amarillo);
+    box-shadow: 0 4px 12px rgba(245,124,0,.4);
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 12px 20px;
+    transition: .3s;
+}
+
+.muertos button:hover{
+    background-color: var(--rosa);
+    transform: translateY(-2px);
+}
+
+.muertos #encabezado{
+    background-color: var(--noche);
+    background-image: url(imagenes/portada-muertos.jpg);
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: multiply;
+
+    color: white;
+    text-align: center;
+    padding: 90px 15px 80px;
+}
+
+.muertos .encabezado_principal{
+    color: var(--amarillo);
+    font-size: 3em;
+    text-shadow: 3px 3px 10px black;
+}
+
+.muertos .encabezado_secundario{
+    text-shadow: 2px 2px 8px black;
+}
+
+.seccion{
+    position: relative;
+}
+
+
 }
 
 /* Menú (sobrescribe el verde de style.css) */
@@ -43,10 +136,60 @@ body.muertos{
 .muertos .encabezado_principal{ color: var(--naranja); }
 
 /* Secciones */
+ main
 .seccion .contenedor{
     padding: 70px 15px;
     text-align: center;
 }
+estilos
+
+.seccion h2{
+    color: var(--morado);
+    margin-bottom: 20px;
+}
+
+.seccion h3{
+    color: var(--rosa);
+    margin-top: 10px;
+}
+
+.seccion h2::after{
+    content: " ❁ ❁ ❁ ❁ ❁ ❁ ❁ ❁ ❁ ❁ ❁ ";
+    display: block;
+    color: #f57c00;
+    letter-spacing: 8px;
+    font-size: 2rem;
+    margin-top: 12px;
+}
+
+.fondo_oscuro{
+    background: linear-gradient(
+        180deg,
+        #251136,
+        var(--noche)
+    );
+
+    color: white;
+}
+
+.fondo_oscuro h2{
+    color: var(--amarillo);
+}
+
+.fondo_oscuro h3{
+    color: var(--naranja);
+}
+
+.seccion ul{
+    text-align: left;
+    font-size: 1.15em;
+    line-height: 1.8;
+}
+
+.seccion li{
+    margin: 8px 0;
+}
+
 .seccion h2{ color: var(--morado); }
 .seccion h3{ color: var(--rosa); margin-top: 10px; }
 .fondo_oscuro{ background-color: var(--noche); color: var(--papel); }
@@ -57,10 +200,42 @@ body.muertos{
 .seccion li{ margin: 8px 0; }
 
 /* Espacios vacíos para tus imágenes */
+main
 .espacio-imagen{
     display: flex;
     align-items: center;
     justify-content: center;
+ estilos
+
+    min-height: 200px;
+
+    border: 3px dashed var(--naranja);
+
+    border-radius: 20px;
+
+    background-color: rgba(91,26,138,.10);
+
+    color: var(--morado);
+
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+.espacio-imagen img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.fondo_oscuro .espacio-imagen{
+    color: var(--amarillo);
+    background-color: rgba(255,255,255,.05);
+}
+
     min-height: 200px;
     border: 3px dashed var(--naranja);
     border-radius: 15px;
@@ -73,12 +248,119 @@ body.muertos{
 .fondo_oscuro .espacio-imagen{ color: var(--amarillo); }
 
 /* Tarjetas */
+ main
 .grupo_tarjetas{
     display: flex;
     flex-direction: column;
     gap: 20px;
     margin: 30px 0;
 }
+ estilos
+
+.tarjeta{
+    flex: 1;
+
+    background-color: white;
+
+    color: var(--noche);
+
+    border-top: 8px solid var(--naranja);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.15);
+
+    transition: .3s;
+}
+
+.tarjeta:hover{
+    transform: translateY(-6px);
+}
+
+.tarjeta p{
+    font-size: 1.1em;
+}
+
+.tarjeta ul{
+    font-size: 1.05em;
+}
+
+.fondo_oscuro .tarjeta{
+    background-color: #311b52;
+    color: white;
+}
+
+.fondo_oscuro .tarjeta h3{
+    color: var(--amarillo);
+}
+
+.muestra{
+    display: block;
+
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    border: 3px solid var(--noche);
+}
+
+.c_naranja{
+    background:
+    linear-gradient(
+        90deg,
+        var(--naranja) 50%,
+        var(--amarillo) 50%
+    );
+}
+
+.c_morado{
+    background: var(--morado);
+}
+
+.c_blanco{
+    background: white;
+}
+
+.c_rosa{
+    background: var(--rosa);
+}
+
+.seccion::before{
+    content: "";
+    display: block;
+    height: 8px;
+
+    background:
+    repeating-linear-gradient(
+        90deg,
+        var(--naranja),
+        var(--naranja) 20px,
+        var(--amarillo) 20px,
+        var(--amarillo) 40px
+    );
+}
+
+@media(min-width:950px){
+
+    .muertos #encabezado{
+        padding-top: 90px;
+    }
+
+    .grupo_tarjetas{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .grupo_tarjetas .tarjeta{
+        min-width: 220px;
+    }
+
 .tarjeta{
     flex: 1;
     background-color: #fff;
@@ -111,14 +393,31 @@ body.muertos{
     .muertos #encabezado{ padding-top: 90px; } /* el menú es fijo */
     .grupo_tarjetas{ flex-direction: row; flex-wrap: wrap; }
     .grupo_tarjetas .tarjeta{ min-width: 220px; }
+main
     .dos_columnas{
         display: flex;
         align-items: center;
         gap: 40px;
         text-align: left;
     }
+estilos
+
+    .dos_columnas .espacio-imagen,
+    .dos_columnas .texto{
+        width: 50%;
+    }
+
+    .dos_columnas .espacio-imagen{
+        min-height: 400px;
+    }
+
+    .seccion ul{
+        margin-left: 0;
+    }
+
     .dos_columnas .espacio-imagen,
     .dos_columnas .texto{ width: 50%; }
     .dos_columnas .espacio-imagen{ min-height: 400px; }
     .seccion ul{ margin-left: 0; }
+main
 }
