@@ -3,7 +3,7 @@
 :root{
     --naranja: #f57c00;
     --amarillo: #ffc400;
-    --morado: #34001f;
+    --morado: rgb(72, 0, 72) ;
     --rosa: #d81b78;
     --noche: #060109;
     --papel:  #9e69e4;
