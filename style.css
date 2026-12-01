@@ -24,7 +24,7 @@ button{
     background-color: #3E7A3B;
 }
 button:hover{
-    background-color: #1A2E1A;
+    background-color: #0aff0a;
 }
 .contenedor{
     max-width: 1400px;
@@ -76,7 +76,7 @@ header a:hover{
     height: 500px;
     background-image: url(imagenes/fondoMEX.jpg);
     color: #FFD700;
-    -webkit-text-stroke: 2px black;;
+    -webkit-text-stroke: 1.25px black;;
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
